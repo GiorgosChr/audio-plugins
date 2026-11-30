@@ -1,6 +1,6 @@
 # Plugins by Brand
 
-The same 60 plugins as [README.md](README.md), grouped by developer instead of by type.
+The same 61 plugins as [README.md](README.md), grouped by developer instead of by type.
 
 **29 developers.**
 
@@ -12,7 +12,7 @@ The same 60 plugins as [README.md](README.md), grouped by developer instead of b
 | [Dusk Audio](#dusk-audio) | 4 |
 | [Native Instruments](#native-instruments) | 3 |
 | [Glitchmachines](#glitchmachines) | 2 |
-| [Neural DSP](#neural-dsp) | 2 |
+| [Neural DSP](#neural-dsp) | 3 |
 | [Big Man Labs](#big-man-labs) | 1 |
 | [CIRCVIT](#circvit) | 1 |
 | [Dear Reality](#dear-reality) | 1 |
@@ -109,6 +109,7 @@ The same 60 plugins as [README.md](README.md), grouped by developer instead of b
 | Plugin | Type | Formats | Link |
 | --- | --- | --- | --- |
 | Archetype: Gojira X | Guitar / Bass Amp Sims | VST2, VST3, AU, AAX | [neuraldsp.com](https://neuraldsp.com/plugins/archetype-gojira) |
+| Archetype: Misha Mansoor X | Guitar / Bass Amp Sims | VST2, VST3, AU, AAX | [neuraldsp.com](https://neuraldsp.com/plugins/archetype-misha-mansoor) |
 | Archetype: Nolly X | Guitar / Bass Amp Sims | VST2, VST3, AU, AAX | [neuraldsp.com](https://neuraldsp.com/plugins/archetype-nolly) |
 
 ## Big Man Labs

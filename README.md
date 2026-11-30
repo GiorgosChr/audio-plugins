@@ -6,10 +6,10 @@ Excludes REAPER's bundled effects (ReaEQ, ReaComp, ReaVerb, etc. — these live 
 
 Also available grouped by developer: [BRANDS.md](BRANDS.md).
 
-**60 plugins** scanned from:
+**61 plugins** scanned from:
 
 - `/Library/Audio/Plug-Ins/{VST,VST3,Components}`
-- `~/Library/Audio/Plug-Ins/{VST3,Components}`
+- `~/Library/Audio/Plug-Ins/{VST,VST3,Components}`
 - `/Library/Application Support/Avid/Audio/Plug-Ins` (AAX)
 
 ---
@@ -132,6 +132,7 @@ Also available grouped by developer: [BRANDS.md](BRANDS.md).
 | Plugin | Developer | Formats | Link |
 | --- | --- | --- | --- |
 | Archetype: Gojira X | Neural DSP | VST2, VST3, AU, AAX | [neuraldsp.com](https://neuraldsp.com/plugins/archetype-gojira) |
+| Archetype: Misha Mansoor X | Neural DSP | VST2, VST3, AU, AAX | [neuraldsp.com](https://neuraldsp.com/plugins/archetype-misha-mansoor) |
 | Archetype: Nolly X | Neural DSP | VST2, VST3, AU, AAX | [neuraldsp.com](https://neuraldsp.com/plugins/archetype-nolly) |
 | BIAS FX 2 | Positive Grid | VST2, VST3, AU | [positivegrid.com](https://www.positivegrid.com/products/bias-fx-2) |
 | Neural Amp Modeler | Steven Atkinson | VST3, AU | [neuralampmodeler.com](https://www.neuralampmodeler.com) |
@@ -184,5 +185,5 @@ Also available grouped by developer: [BRANDS.md](BRANDS.md).
 | Dusk Audio | 4 |
 | Native Instruments | 3 |
 | Glitchmachines | 2 |
-| Neural DSP | 2 |
+| Neural DSP | 3 |
 | Others (1 each) | 22 |
